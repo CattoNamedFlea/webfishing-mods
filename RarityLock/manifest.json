@@ -1,0 +1,11 @@
+{
+  "Id": "RarityLock",
+  "PackPath": "RarityLock.pck",
+  "Dependencies": ["TackleBox"],
+  "Metadata": {
+    "Name": "RarityLock",
+    "Author": "CattoNamedFlea",
+    "Version": "1.0.0",
+    "Description": "Lock your catches to one rarity for extra bait, to finish your journal without endless gambling. Client-side."
+  }
+}
